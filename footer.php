@@ -93,7 +93,7 @@
                     </li>
                     <li class="flex items-center gap-2.5">
                         <i class="fa-solid fa-envelope text-primary text-xs"></i>
-                        <span>hello@saveur.id</span>
+                        <span>NasyaCo@gmail.com</span>
                     </li>
                 </ul>
             </div>

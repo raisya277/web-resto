@@ -55,7 +55,7 @@ $populer = $koneksi->query("SELECT * FROM menu WHERE badge = 'Populer' AND statu
             <div class="relative hero-image-wrap" data-aos="fade-left" data-aos-delay="200">
                 <!-- Main image card -->
                 <div class="relative rounded-3xl overflow-hidden bg-gradient-to-br from-primary-light to-cream aspect-[4/5] shadow-xl">
-                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+                    <img src="assets/img/restaurant.webp"
                          alt="Menu spesial Nasya & Co."
                          class="absolute inset-0 w-full h-full object-cover">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/15 via-transparent to-transparent"></div>
